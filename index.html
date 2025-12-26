@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style></style>
+  </head>
+  <body>
+    <h1>Assignment 16</h1>
+    <!-- program 01 -->
+    <h1>Program 01:show input value</h1>
+    <div id="para">
+      <form action="get">
+        <input
+          type="text"
+          name="name"
+          id="UserName"
+          placeholder="Enter your name"
+        />
+
+        <p id="expandLories">user name is</p>
+        <input type="button" value="ShowName" onclick="para()" />
+        <!-- program 02 -->
+        <!-- 2. Write a JS program that takes two numbers from input fields and shows their sum in a paragraph on button click.  -->
+        <hr />
+        <h1>program 02 :Add two numbers</h1>
+        <input type="text" name="" id="num1" placeholder="Enter First number" />
+        <br />
+        <input
+          type="text"
+          name=""
+          id="num2"
+          placeholder="Enter Seconde number"
+        />
+        <br />
+        <p id="addition"></p>
+        <input type="button" value="ADD" onclick="numbers()" id="button" />
+        <hr />
+        <h1>program 03 :Change Text</h1>
+
+        <p id="lessText">
+          Lorem ipsum dolor sit amet consectetur, adipisicing
+          <a href="javascript:void(0)" onclick="changeText()"
+            ><em>show more....</em></a
+          >
+        </p>
+        <!-- program 04 -->
+        <!--  6. Write a JS program that changes the color of a heading when the user hovers the mouse over it. -->
+        <hr />
+        <h1>Program 04:</h1>
+        <p
+          onmouseover="this.style.color='red'"
+          onmouseout="this.style.color='pink'"
+        >
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Illum cumque
+          aliquid voluptate inventore rem repudiandae dolore repellat unde? Qui
+          magnam fugit autem eaque velit soluta rem illum quam error! Nobis.
+        </p>
+
+        <!-- Program 05 -->
+        <!-- 5. Write a JS program that changes the text of a paragraph when a button is clicked. -->
+
+        <hr />
+        <h1>Program 05:</h1>
+
+        <p id="changePara">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam
+          officia ipsam ut quasi labore et vel cum dicta repudiandae. Adipisci,
+          blanditiis! Optio iste adipisci repellat, soluta saepe tenetur
+          accusantium maiores?
+        </p>
+        <button onclick="changeText()" type="button">Change text</button>
+      </form>
+    </div>
+    <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIwHWUuNba4dDb-jSY3caiIszV6h01r12R6A&s" alt="" height="200" width="200" id="image" onclick="changeImage()"></div>
+
+
+    <script src="program.js"></script>
+  </body>
+</html>
